@@ -14,9 +14,9 @@ labels:
 options:
 - version: '5.3'
   default: true
-  tag: 5.3-nginx-r10
+  tag: 5.3-nginx-r11
 
-  digest: sha256:3bf1080cd185a428cdc5754b0e008d7bd60f85249f1c985f88488ae954e7d35b
+  digest: sha256:0c3e9a95cad317145d67c0b272fb3f05507864f301cd13e9b429621a59831513
 links:
 - name: backend
   title: Moodle
