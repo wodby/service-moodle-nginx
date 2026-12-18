@@ -3,7 +3,7 @@ type: service
 from: nginx-proxy
 guidance: GUIDANCE.md
 fromVersionConstraint: "^1.0.0"
-fromVersion: "1.2.13"
+fromVersion: "1.2.14"
 title: Nginx (Moodle)
 
 labels:
@@ -14,9 +14,9 @@ labels:
 options:
 - version: '5.3'
   default: true
-  tag: 5.3-nginx-r11
+  tag: 5.3-nginx-r12
 
-  digest: sha256:0c3e9a95cad317145d67c0b272fb3f05507864f301cd13e9b429621a59831513
+  digest: sha256:e80e50b4e63d9be6764db91ab33d65a6ead1f88cbbf3c54249d063b9890350f9
 links:
 - name: backend
   title: Moodle
